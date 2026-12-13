@@ -1,47 +1,46 @@
-# Data Science Tools Project
+# Customer Churn Analysis
 
-## Overview
+Exploratory analysis, churn prediction and customer segmentation on telecom customer data, in Python.
 
-This project demonstrates the use of essential Data Science tools and techniques in Python. It includes data loading, preprocessing, exploratory data analysis (EDA), visualization, and basic machine learning workflows using Jupyter Notebook.
+## What it does
 
-## Features
+- Loads and cleans the raw churn dataset
+- Exploratory data analysis: churn rate by contract type, tenure, services and charges
+- Feature engineering and scaling (`StandardScaler`, encoding of categorical columns)
+- Trains classification models to predict churn and compares them on standard metrics
+- Applies clustering to segment customers by behaviour, so retention effort can be targeted
 
-* Data loading and preprocessing
-* Data cleaning
-* Exploratory Data Analysis (EDA)
-* Data visualization
-* Machine Learning workflow
-* Performance evaluation
-
-## Technologies Used
-
-* Python
-* Jupyter Notebook
-* Pandas
-* NumPy
-* Matplotlib
-* Scikit-learn
-
-## Project Structure
+## Files
 
 ```
-├── DStools_v4.ipynb
-├── README.md
-└── requirements.txt
+├── DStools_v4 (2) (1) (1).ipynb   # main analysis notebook
+├── churn.csv                      # dataset
+└── README.md
 ```
 
-## How to Run
+## Run it
 
-1. Clone the repository.
-2. Install the required libraries:
+```bash
+git clone https://github.com/Fares7-coder/Customer-Churn-Analysis.git
+cd Customer-Churn-Analysis
+pip install pandas numpy matplotlib scikit-learn jupyter
+jupyter notebook "DStools_v4 (2) (1) (1).ipynb"
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Open the notebook in Jupyter Notebook or VS Code.
-4. Run the cells in order.
+Run the cells in order.
 
-## Author
+## Tech
 
-Fares Naga
+Python · Jupyter · pandas · NumPy · scikit-learn · Matplotlib
 
+## What I'd improve next
+
+- [ ] Rename the notebook to `churn_analysis.ipynb` — the `(2) (1) (1)` suffixes are download artefacts
+- [ ] Add the `requirements.txt` this README used to reference
+- [ ] Split the notebook into `01_eda.ipynb` and `02_modeling.ipynb`
+- [ ] Move `churn.csv` out of the repo and link to its source
+- [ ] Report the best model's accuracy, precision and recall here
+
+---
+
+**Fares Naga** — [LinkedIn](https://www.linkedin.com/in/fares-naga) · [GitHub](https://github.com/Fares7-coder)
