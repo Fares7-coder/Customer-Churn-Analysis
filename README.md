@@ -15,6 +15,7 @@ Exploratory analysis, churn prediction and customer segmentation on telecom cust
 ```
 ├── DStools_v4 (2) (1) (1).ipynb   # main analysis notebook
 ├── churn.csv                      # dataset
+├── requirements.txt
 └── README.md
 ```
 
@@ -23,7 +24,7 @@ Exploratory analysis, churn prediction and customer segmentation on telecom cust
 ```bash
 git clone https://github.com/Fares7-coder/Customer-Churn-Analysis.git
 cd Customer-Churn-Analysis
-pip install pandas numpy matplotlib scikit-learn jupyter
+pip install -r requirements.txt
 jupyter notebook "DStools_v4 (2) (1) (1).ipynb"
 ```
 
@@ -36,7 +37,7 @@ Python · Jupyter · pandas · NumPy · scikit-learn · Matplotlib
 ## What I'd improve next
 
 - [ ] Rename the notebook to `churn_analysis.ipynb` — the `(2) (1) (1)` suffixes are download artefacts
-- [ ] Add the `requirements.txt` this README used to reference
+- [x] Add the `requirements.txt`
 - [ ] Split the notebook into `01_eda.ipynb` and `02_modeling.ipynb`
 - [ ] Move `churn.csv` out of the repo and link to its source
 - [ ] Report the best model's accuracy, precision and recall here
